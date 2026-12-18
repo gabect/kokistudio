@@ -1,0 +1,357 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#12343a" />
+  <title>Koki Studio — Koki Play y Virtual Desk</title>
+  <meta
+    name="description"
+    content="Koki Studio es un estudio independiente que conecta Koki Play —juegos gratuitos de navegador— y Virtual Desk, tu escritorio virtual interactivo."
+  />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Koki Studio" />
+  <meta property="og:title" content="Koki Studio — Juegos web y aplicaciones ligeras" />
+  <meta
+    property="og:description"
+    content="Explora Koki Play (Mango Catcher, Tropical Run y DracoGotchi) y Virtual Desk, creados para correr al instante en tu navegador."
+  />
+  <meta property="og:image" content="assets/koki-studio-hero.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Koki Studio — Koki Play y Virtual Desk" />
+  <meta
+    name="twitter:description"
+    content="Juegos de navegador en Koki Play y productividad táctil en Virtual Desk."
+  />
+  <meta name="twitter:image" content="assets/koki-studio-hero.jpg" />
+
+  <link rel="icon" type="image/jpeg" href="assets/koki-studio-emblem.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content" data-i18n="skip">Saltar al contenido</a>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#inicio" id="brand-home" aria-label="Koki Studio">
+        <span class="brand-mark">
+          <img
+            src="assets/koki-studio-emblem.jpg"
+            alt=""
+            width="512"
+            height="512"
+            decoding="async"
+          />
+        </span>
+        <span class="brand-wordmark">
+          <span class="brand-name">Koki Studio</span>
+          <span class="brand-sub" data-i18n="brand.sub">Games &amp; WebApps</span>
+        </span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Navegación principal" data-i18n-aria="aria.mainNav">
+        <ul class="nav-links">
+          <li><a href="#koki-play" id="nav-kokiplay">Koki Play</a></li>
+          <li><a href="#webapps" id="nav-webapps">Virtual Desk</a></li>
+          <li><a href="#estudio" id="nav-studio" data-i18n="nav.studio">Estudio</a></li>
+        </ul>
+
+        <div class="header-controls">
+          <div class="lang-switch" role="group" aria-label="Idioma" data-i18n-aria="nav.langLabel">
+            <button type="button" class="lang-btn" id="lang-es" data-lang="es" aria-pressed="true">ES</button>
+            <button type="button" class="lang-btn" id="lang-en" data-lang="en" aria-pressed="false">EN</button>
+          </div>
+          <a
+            class="btn btn-primary nav-cta"
+            id="nav-cta-kokiplay"
+            href="https://kokiplay.site/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <span data-i18n="nav.cta">Ir a Koki Play</span>
+            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <path d="M4.5 10h11m0 0-4.2-4.2M15.5 10l-4.2 4.2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </a>
+        </div>
+      </nav>
+
+      <button
+        type="button"
+        class="menu-toggle"
+        id="menu-toggle"
+        aria-label="Abrir menú"
+        data-i18n-aria="aria.openMenu"
+        aria-expanded="false"
+        aria-controls="mobile-drawer"
+      >
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobile-drawer">
+      <ul>
+        <li><a href="#koki-play" class="mobile-nav-link">Koki Play</a></li>
+        <li><a href="#webapps" class="mobile-nav-link">Virtual Desk</a></li>
+        <li><a href="#estudio" class="mobile-nav-link" data-i18n="nav.studio">Estudio</a></li>
+      </ul>
+      <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px;">
+        <span style="font-size:0.84rem;font-weight:700;color:var(--ink-muted);" data-i18n="nav.langLabel">Idioma</span>
+        <div class="lang-switch" role="group" aria-label="Idioma móvil" data-i18n-aria="nav.langLabel">
+          <button type="button" class="lang-btn" data-lang="es" aria-pressed="true">ES</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+      </div>
+      <a
+        class="btn btn-primary"
+        href="https://kokiplay.site/"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <span data-i18n="nav.cta">Ir a Koki Play</span>
+        <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+          <path d="M4.5 10h11m0 0-4.2-4.2M15.5 10l-4.2 4.2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+      </a>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero-section" id="inicio">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow" data-i18n="hero.eyebrow">Estudio independiente · Web</p>
+          <h1 data-i18n-html="hero.title">
+            Juegos y WebApps hechos para abrirse <em>al instante.</em>
+          </h1>
+          <p class="hero-lead" data-i18n="hero.lead">
+            Koki Studio reúne nuestras creaciones interactivas en un solo punto de partida: juega gratis en el navegador con Koki Play u organiza tu espacio diario con Virtual Desk.
+          </p>
+          <div class="hero-actions">
+            <a
+              class="btn btn-primary"
+              id="hero-cta-kokiplay"
+              href="https://kokiplay.site/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span data-i18n="hero.ctaPlay">Explorar Koki Play</span>
+              <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M4.5 10h11m0 0-4.2-4.2M15.5 10l-4.2 4.2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+            <a
+              class="btn btn-secondary"
+              id="hero-cta-virtualdesk"
+              href="https://gabect.github.io/VirtualDesk/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span data-i18n="hero.ctaDesk">Abrir Virtual Desk</span>
+              <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M6 14 14 6m0 0H7.5M14 6v6.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+          </div>
+          <div class="hero-meta">
+            <span data-i18n="hero.meta1">Sin descargas ni cuentas</span>
+            <span data-i18n="hero.meta2">Escritorio y móvil</span>
+            <span data-i18n="hero.meta3">100% gratuito en el navegador</span>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <figure class="hero-frame" style="margin:0;">
+            <img
+              src="assets/koki-studio-hero.jpg"
+              alt="Ilustración editorial del escritorio creativo de Koki Studio con ventana abierta hacia montañas tropicales, portátil, libreta, café y un pequeño coquí naranja."
+              data-i18n-alt="aria.heroAlt"
+              width="1152"
+              height="864"
+              fetchpriority="high"
+            />
+            <figcaption class="hero-caption">
+              <strong>Koki Studio</strong>
+              <span data-i18n="hero.caption">Koki Play · Virtual Desk</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 01: Koki Play -->
+    <section class="kokiplay-section" id="koki-play" aria-labelledby="kokiplay-heading">
+      <div class="wrap">
+        <div class="kokiplay-band reveal">
+          <div class="kokiplay-top">
+            <div class="kokiplay-copy">
+              <p class="eyebrow eyebrow--light" data-i18n="kokiplay.eyebrow">01 · Portal de juegos</p>
+              <h2 id="kokiplay-heading">Koki Play</h2>
+              <p data-i18n="kokiplay.desc">
+                Nuestro portal de juegos originales hechos para el navegador. Partidas rápidas de 60 segundos, recorridos tropicales y mascotas de bolsillo — sin instalaciones, listos en computadora o teléfono.
+              </p>
+              <div class="kokiplay-actions">
+                <a
+                  class="btn btn-primary"
+                  id="kokiplay-cta"
+                  href="https://kokiplay.site/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <span data-i18n="kokiplay.cta">Entrar a Koki Play</span>
+                  <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                    <path d="M4.5 10h11m0 0-4.2-4.2M15.5 10l-4.2 4.2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </a>
+                <span class="kokiplay-domain">kokiplay.site</span>
+              </div>
+            </div>
+
+            <a
+              class="kokiplay-media"
+              href="https://kokiplay.site/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Abrir kokiplay.site"
+              data-i18n-aria="aria.openKokiPlay"
+            >
+              <img
+                src="assets/koki-play-showcase.jpg"
+                alt="Ilustración del universo de Koki Play mostrando colinas caribeñas, mangos dorados, pista de skate, un pequeño dragón verde y un coquí naranja."
+                data-i18n-alt="aria.kokiPlayAlt"
+                width="1344"
+                height="756"
+                loading="lazy"
+                decoding="async"
+              />
+            </a>
+          </div>
+
+          <!-- Direct links to the 3 live Koki Play titles -->
+          <div class="games-strip" id="kokiplay-games" aria-label="Juegos en Koki Play" data-i18n-aria="aria.kokiPlayGames">
+            <!-- Populated cleanly via app.js with static fallback -->
+            <noscript>
+              <a class="game-row-link" href="https://kokiplay.site/mango-catcher.html" target="_blank" rel="noopener noreferrer">
+                <span class="game-meta"><span>Arcade · 60s</span></span>
+                <h3>Mango Catcher</h3>
+                <p>Atrapa mangos maduros, suma +5 con mangos dorados y esquiva cocos en 60 segundos.</p>
+                <span class="game-cta-inline">Jugar ahora →</span>
+              </a>
+            </noscript>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 02: WebApps (Virtual Desk) -->
+    <section class="webapps-section" id="webapps" aria-labelledby="webapps-heading">
+      <div class="wrap">
+        <div class="section-header reveal">
+          <div>
+            <p class="eyebrow" data-i18n="webapps.eyebrow">02 · WebApps del estudio</p>
+            <h2 id="webapps-heading" data-i18n="webapps.title">Herramientas web ligeras</h2>
+          </div>
+          <p data-i18n="webapps.subtitle">
+            Aplicaciones enfocadas y táctiles que viven en tu navegador, listas para usar en segundos.
+          </p>
+        </div>
+
+        <div class="webapp-list" id="webapps-container">
+          <!-- Populated from extensible WEBAPPS registry in app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 03: About Koki Studio -->
+    <section class="studio-section" id="estudio" aria-labelledby="studio-heading">
+      <div class="wrap">
+        <div class="studio-panel reveal">
+          <div class="studio-intro">
+            <p class="eyebrow" data-i18n="studio.eyebrow">03 · Sobre el estudio</p>
+            <h2 id="studio-heading" data-i18n="studio.title">Menos fricción, más juego y claridad.</h2>
+            <p data-i18n="studio.desc">
+              Koki Studio nace con una idea sencilla: construir experiencias web directas, cálidas y útiles que respeten tu tiempo. Cada proyecto evoluciona una iteración a la vez, combinando diseño artesanal con tecnología web moderna.
+            </p>
+          </div>
+
+          <div class="principles-list">
+            <article class="principle-item">
+              <span class="principle-num" aria-hidden="true">01</span>
+              <div>
+                <h3 data-i18n="studio.p1Title">Directo en el navegador</h3>
+                <p data-i18n="studio.p1Desc">Haces clic y ya estás dentro. Sin descargas, registros obligatorios ni configuraciones complejas.</p>
+              </div>
+            </article>
+            <article class="principle-item">
+              <span class="principle-num" aria-hidden="true">02</span>
+              <div>
+                <h3 data-i18n="studio.p2Title">Diseño táctil y ligero</h3>
+                <p data-i18n="studio.p2Desc">Cuidamos cada superficie, color e interacción para que tanto un juego como un escritorio virtual se sientan vivos y rápidos.</p>
+              </div>
+            </article>
+            <article class="principle-item">
+              <span class="principle-num" aria-hidden="true">03</span>
+              <div>
+                <h3 data-i18n="studio.p3Title">Un estudio en crecimiento</h3>
+                <p data-i18n="studio.p3Desc">Hoy conectamos Koki Play y Virtual Desk, y esta casa está pensada para sumar nuevas WebApps a medida que cobren vida.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="brand-mark">
+            <img
+              src="assets/koki-studio-emblem.jpg"
+              alt=""
+              width="512"
+              height="512"
+              loading="lazy"
+              decoding="async"
+            />
+          </span>
+          <span class="brand-wordmark">
+            <span class="brand-name">Koki Studio</span>
+            <span class="brand-sub" data-i18n="footer.tagline">Estudio web independiente</span>
+          </span>
+        </div>
+
+        <nav class="footer-links" aria-label="Enlaces del pie de página" data-i18n-aria="aria.footerNav">
+          <a href="https://kokiplay.site/" target="_blank" rel="noopener noreferrer">Koki Play</a>
+          <a href="https://gabect.github.io/VirtualDesk/" target="_blank" rel="noopener noreferrer">Virtual Desk</a>
+          <a href="https://github.com/gabect" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://buymeacoffee.com/kokiwork" target="_blank" rel="noopener noreferrer" data-i18n="footer.coffee">Apoyar con un café</a>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Koki Studio</span>
+        <span data-i18n="footer.note">Hecho con curiosidad para la web abierta.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
